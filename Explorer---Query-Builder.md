@@ -1,4 +1,4 @@
-# Explorer and Query builder
+# Trust Interface Framework
 
 The goals of the Trust application are as follows:
 
@@ -8,8 +8,9 @@ The goals of the Trust application are as follows:
 
 ## Natural language
 
-It's all about the ability to explore the dataset and understand things about users _that can be easily expressed in everyday language._
+The Trust FE takes concepts that can _ clearly expressed in everyday language_, converts them to _aggregation pipelines_ and displays the results in _data visualizations._
 
+### Statements
 
 
 
